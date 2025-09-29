@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triângulos - Enciclopédia Matemática</title>
+    <meta name="description" content="Site educativo completo sobre triângulos: classificação, fórmulas e exemplos práticos">
+    <link rel="stylesheet" href="src/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>📐 Triângulos</h1>
+                <p>Enciclopédia Matemática</p>
+            </div>
+            <div class="search-container">
+                <input type="search" placeholder="Pesquisar..." class="search-input" id="searchInput">
+                <button class="search-btn" onclick="performSearch()">🔍</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Explore o Mundo dos Triângulos</h2>
+                <p>Descubra tudo sobre classificação, propriedades e fórmulas essenciais</p>
+            </div>
+            <div class="hero-visual">
+                <div class="triangle-showcase">
+                    <div class="triangle equilatero"></div>
+                    <div class="triangle isosceles"></div>
+                    <div class="triangle escaleno"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-grid">
+            <article class="card" id="classificacao-lados">
+                <header class="card-header">
+                    <h3>📏 Classificação por Lados</h3>
+                </header>
+                <div class="card-content">
+                    <div class="triangle-type">
+                        <h4>Triângulo Equilátero</h4>
+                        <div class="triangle-visual equilatero-large"></div>
+                        <p><strong>Características:</strong> Todos os três lados são iguais</p>
+                        <p><strong>Propriedades:</strong> Todos os ângulos medem 60°</p>
+                        <div class="formula">
+                            <strong>Perímetro:</strong> P = 3 × lado
+                        </div>
+                    </div>
+                    
+                    <div class="triangle-type">
+                        <h4>Triângulo Isósceles</h4>
+                        <div class="triangle-visual isosceles-large"></div>
+                        <p><strong>Características:</strong> Dois lados iguais</p>
+                        <p><strong>Propriedades:</strong> Dois ângulos da base são iguais</p>
+                        <div class="formula">
+                            <strong>Perímetro:</strong> P = 2 × lado igual + base
+                        </div>
+                    </div>
+                    
+                    <div class="triangle-type">
+                        <h4>Triângulo Escaleno</h4>
+                        <div class="triangle-visual escaleno-large"></div>
+                        <p><strong>Características:</strong> Todos os lados são diferentes</p>
+                        <p><strong>Propriedades:</strong> Todos os ângulos são diferentes</p>
+                        <div class="formula">
+                            <strong>Perímetro:</strong> P = a + b + c
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" id="classificacao-angulos">
+                <header class="card-header">
+                    <h3>📐 Classificação por Ângulos</h3>
+                </header>
+                <div class="card-content">
+                    <div class="angle-type">
+                        <h4>Triângulo Acutângulo</h4>
+                        <div class="angle-visual acuto"></div>
+                        <p><strong>Definição:</strong> Todos os ângulos são agudos (menores que 90°)</p>
+                        <p><strong>Exemplo:</strong> Ângulos de 60°, 70° e 50°</p>
+                    </div>
+                    
+                    <div class="angle-type">
+                        <h4>Triângulo Retângulo</h4>
+                        <div class="angle-visual reto"></div>
+                        <p><strong>Definição:</strong> Um ângulo reto (90°)</p>
+                        <p><strong>Teorema de Pitágoras:</strong> a² + b² = c²</p>
+                        <div class="formula special">
+                            <strong>Área:</strong> A = (base × altura) ÷ 2
+                        </div>
+                    </div>
+                    
+                    <div class="angle-type">
+                        <h4>Triângulo Obtusângulo</h4>
+                        <div class="angle-visual obtuso"></div>
+                        <p><strong>Definição:</strong> Um ângulo obtuso (maior que 90°)</p>
+                        <p><strong>Exemplo:</strong> Ângulos de 120°, 40° e 20°</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" id="formulas-basicas">
+                <header class="card-header">
+                    <h3>🧮 Fórmulas Essenciais</h3>
+                </header>
+                <div class="card-content">
+                    <div class="formula-section">
+                        <h4>Área do Triângulo</h4>
+                        <div class="formula-box">
+                            <div class="formula-main">
+                                A = (base × altura) ÷ 2
+                            </div>
+                            <p>Fórmula básica para qualquer triângulo</p>
+                        </div>
+                        
+                        <div class="formula-box">
+                            <div class="formula-main">
+                                A = √[s(s-a)(s-b)(s-c)]
+                            </div>
+                            <p><strong>Fórmula de Heron</strong> onde s = (a+b+c)÷2</p>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-section">
+                        <h4>Perímetro</h4>
+                        <div class="formula-box">
+                            <div class="formula-main">
+                                P = a + b + c
+                            </div>
+                            <p>Soma de todos os lados</p>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-section">
+                        <h4>Lei dos Cossenos</h4>
+                        <div class="formula-box">
+                            <div class="formula-main">
+                                c² = a² + b² - 2ab·cos(C)
+                            </div>
+                            <p>Para encontrar um lado conhecendo dois lados e o ângulo entre eles</p>
+                        </div>
+                    </div>
+                    
+                    <div class="calculator">
+                        <h4>Calculadora de Área</h4>
+                        <div class="calc-inputs">
+                            <input type="number" placeholder="Base" id="base" class="calc-input">
+                            <input type="number" placeholder="Altura" id="altura" class="calc-input">
+                            <button onclick="calcularArea()" class="calc-btn">Calcular</button>
+                        </div>
+                        <div class="calc-result" id="resultado"></div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="examples-section">
+            <h3>💡 Exemplos Práticos</h3>
+            <div class="examples-grid">
+                <div class="example-card">
+                    <h4>Problema 1</h4>
+                    <p>Um triângulo tem base de 8 cm e altura de 6 cm. Qual sua área?</p>
+                    <div class="solution">
+                        <strong>Solução:</strong> A = (8 × 6) ÷ 2 = 24 cm²
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h4>Problema 2</h4>
+                    <p>Um triângulo equilátero tem lado de 5 cm. Qual seu perímetro?</p>
+                    <div class="solution">
+                        <strong>Solução:</strong> P = 3 × 5 = 15 cm
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h4>Problema 3</h4>
+                    <p>Em um triângulo retângulo, os catetos medem 3 cm e 4 cm. Qual a hipotenusa?</p>
+                    <div class="solution">
+                        <strong>Solução:</strong> c² = 3² + 4² = 9 + 16 = 25, logo c = 5 cm
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h4>Triângulos - Enciclopédia Matemática</h4>
+                <p>Material didático desenvolvido para auxiliar estudantes de matemática</p>
+            </div>
+            
+            <form class="feedback-form" onsubmit="enviarFeedback(event)">
+                <h4>💬 Deixe seu Feedback</h4>
+                <div class="form-group">
+                    <input type="text" placeholder="Seu nome" required class="form-input" id="nome">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Seu email" required class="form-input" id="email">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Sua mensagem ou sugestão..." required class="form-textarea" id="mensagem"></textarea>
+                </div>
+                <button type="submit" class="form-submit">Enviar Feedback</button>
+            </form>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Triângulos - Enciclopédia Matemática. Material educativo gratuito © Wilhelm Grup.</p>
+        </div>
+    </footer>
+
+    <script src="src/script.js"></script>
+</body>
+</html>
